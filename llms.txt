@@ -1,0 +1,83 @@
+# Kirill Izmikov
+
+> Subsea engineering, industrial SaaS, and applied AI. Senior Technical Project Manager at Rystad Energy AS and Founder of EktaCore, based in Oslo, Norway. 15+ years spanning deepwater subsea engineering (Aker Solutions, Shtokman), B2B industrial growth and digital twin SaaS (Danfoss, FutureOn), enterprise AI and cloud data platforms (Microsoft Copilot Store, Apache Superset), and independent AI systems (EktaCore, Token0 Watchdog), grounded in Advanced TRIZ. Norwegian citizen; languages: English, Norwegian, Polish.
+
+Kirill Izmikov works across subsea engineering, industrial SaaS commercialization, enterprise AI and data governance delivery, and applied AI systems — including EktaCore (forensic deepfake detection Android app, B2B API, and MCP server; Google for Startups Immersion EMEA 2026 / Antler), Token0 Watchdog (local LLM screening with upstream Google Gemma `gembassy#3` PR), and 4 startups launched with NTNU and Innovation Norway.
+
+## Primary Links
+
+- [Personal Website](https://kirill-developer.github.io/): Portfolio, executive profile, projects, career timeline, and advisory capabilities.
+- [Executive CV (PDF)](https://kirill-developer.github.io/assets/Kirill_Izmikov_CV.pdf): Complete curriculum vitae including full contact details.
+- [JSON Resume](https://kirill-developer.github.io/assets/resume.json): Machine-readable structured career record (JSON Resume schema).
+- [LinkedIn](https://www.linkedin.com/in/kirillizmikov/): Professional network and career history.
+- [GitHub](https://github.com/kirill-developer): Open-source repositories, pipelines, and AI engineering work.
+- [Legacy Site](https://kirillizmikov.com/): Earlier personal domain.
+- [Email](mailto:kirill.izmikov@gmail.com): Direct contact for executive roles, advisory, partnerships, and speaking.
+
+## Key Products & Open Source
+
+- [EktaCore](https://ektacore.com/): Forensic deepfake detection platform featuring an Android app, B2B API, and MCP server. Designed for CPU-fast, explainable authenticity checks and EU AI Act Article 50 audit receipts.
+- [EktaCore MCP Server](https://github.com/EktaCore/mcp-server): Model Context Protocol server exposing EktaCore authenticity verification to agentic workflows.
+- [Token0 Watchdog](https://github.com/kirill-developer/token0-watchdog): First-token log-odds Ollama LLM watchdog. Experiment 07 benchmark results: 2.66x faster than chain-of-thought (CoT), 86.7% fewer completion tokens, 79.0% Policy F1 vs 77.2% CoT, 48.0% vs 55.0% hard-negative false positive rate, with 151 tests passing.
+- [Google Gemma Upstream PR](https://github.com/google-gemma/gembassy/pull/3): Upstream open-source contribution to `google-gemma/gembassy`.
+- [SubseaAI](https://github.com/kirill-developer): Domain AI assistant for offshore subsea data (SODIR & NSTA) built with Python, LangGraph, Chainlit, and Supabase + PostGIS (status: In Development).
+- [Manhattan Traffic Analysis (MTA CRZ Pipeline)](https://github.com/kirill-developer/mta-crz-entries-pipeline): End-to-end GCP, BigQuery, Terraform, Airflow, dbt, dlt, and Looker Studio analytics pipeline covering 110 Manhattan checkpoints.
+- [Manhattan Traffic Dashboard (Looker Studio)](https://lookerstudio.google.com/s/gF6UXDJmAm0): Interactive public dashboard for the MTA CRZ entries pipeline.
+- [SuperRender](https://superrender.vercel.app): High-throughput browser visualization MVP (React, TypeScript, Web Workers, ECharts) rendering 100K+ data points at 60 fps.
+- TRIZ & Venture Portfolio: 11+ applied systematic innovation case studies across 4 founded startups.
+
+## Technical Writing
+
+- [Engineering Notes & Blog](https://kirill-developer.github.io/blog/): Technical write-ups grounded in shipped work, benchmarks, and experiments.
+- [Why Turning Off "Thinking" Made My Local LLM Smarter](https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html): Post #01 — Exp 07 held-out benchmark of first-token log-odds gating, cascades, and regex across 1,500 local security logs on Apple M1, including retired Exp 06c audit.
+- [RSS Feed](https://kirill-developer.github.io/blog/feed.xml): RSS 2.0 feed for new engineering notes.
+
+## Career Experience
+
+- **Senior Technical Project Manager — Rystad Energy AS** (Jun 2024–Present, Oslo): Leads Microsoft Copilot Store agentic AI initiatives, AI-assisted GDPR audit & DAMA data governance, Apache Superset analytics ($40K immediate savings / $5M roadmap ROI), and the Spektra cloud platform (10+ engineering team plus two 5+ teams).
+- **Senior Analyst — Rystad Energy AS** (Feb 2023–Jun 2024, Oslo): Delivered energy market analytics and data-driven advisory.
+- **Independent Consulting & AI/CS Coursework** (Oct 2022–Feb 2023): Independent advisory alongside focused AI and computer science coursework.
+- **Product Specialist — FutureOn AS** (Feb 2021–Oct 2022, acquired by Kongsberg Digital): Worked with Equinor, Shell, Aker BP, and Eni; earned Platinum recognition; delivered €50K+ in usage analytics value.
+- **Business Development Manager — Danfoss Power Solutions AS** (Oct 2017–Oct 2020): Achieved 285% regional sales growth.
+- **Co-Founder & VP Technology — Marine Garden AS** (2016–2017): Recognized in Nordic Top 50 Impact; backed by EU Horizon 2020, Innovation Norway, and Skattefunn.
+- **Co-Owner & Co-Founder — Moonwalk Tomorrow AS** (2015–2016): Co-founded 4 startups with NTNU and Innovation Norway (Pawa tech, Marine Garden, Mocean One, Majiko).
+- **Subsea Systems Engineer — Aker Solutions ASA** (2012–2016): Delivered engineering on Mamba, Kaombo, and Johan Castberg projects.
+- **Subsea Production System Engineer — Shtokman Development AG** (2010–2012): Recipient of the CEO Award (2012).
+
+## Education
+
+- **University of Bergen (UiB)** (2025–2026): Cybersecurity, Web Application Security, and Natural Language Processing (NLP).
+- **Norwegian University of Science and Technology (NTNU)** (2020–2024): Further technical and business coursework.
+- **University of Stavanger (UiS)** (2022): Machine Learning and Deep Learning (CNN).
+- **BI Norwegian Business School** (2020–2022): Business and management coursework.
+- **Northern (Arctic) Federal University** (2005–2010): BEng (Hons), Mechanical Engineering (Oil & Gas), NOKUT-approved in Norway.
+
+## Programs & Certifications
+
+- Google for Startups Immersion EMEA 2026 (powered by Antler) — Completed
+- Google Cloud Startup School: Gemma & Open Models Q4 2026 — Accepted
+- CDMP Data Management Fundamentals (Feb 2026)
+- PRINCE2 Agile
+- TRIZ & Systematic Innovation Advanced Practitioner (ICGTC, 2019)
+- Data Engineering Zoomcamp
+
+## Speaking & Recognition
+
+- Panelist, "AI & the Future of Work", Youth to Business 2025 (BI Oslo)
+- Winner, Google Startup Weekend Oslo — "Angules Drone" (2015)
+- 2nd Place, EPAM Startup Jam (2020)
+- Nordic Top 50 Impact (2019)
+- EU Horizon 2020 & Seal of Excellence
+- CEO Award, Shtokman Development AG (2012)
+- Golden Reserve of Oil & Gas 2010 Finalist
+
+## Advisory & Focus Areas
+
+- Enterprise Agentic AI & Copilot Delivery (bridging executive governance, Microsoft Copilot Store, local LLM guardrails, and MCP workflows)
+- Industrial SaaS & Commercial Scale (digital twins for Equinor/Shell/AkerBP/Eni, distributor growth, and engineering-credible enterprise rollouts)
+- TRIZ Systematic Innovation & 0-to-1 Ventures (ARIZ contradiction resolution, EU H2020 grants, accelerator & founder execution)
+- Cloud Data Platforms & AI Governance (BigQuery/dbt/Airflow/Superset, CDMP, GDPR audits, EU AI Act Art. 50 audit receipts)
+
+## Optional
+
+- [Privacy Note](https://kirill-developer.github.io/): Direct telephone contact is intentionally omitted from public machine-readable files and is available inside the PDF CV upon download.

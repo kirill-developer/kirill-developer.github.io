@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Notes — Kirill Izmikov</title>
+  <meta name="description" content="Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.">
+  <meta name="author" content="Kirill Izmikov">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F4C81" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#090D16" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://kirill-developer.github.io/blog/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Kirill Izmikov — Engineering Notes" href="/blog/feed.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+  <link rel="alternate" type="application/json" href="/assets/resume.json" title="JSON Resume">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kirill Izmikov">
+  <meta property="og:title" content="Engineering Notes — Kirill Izmikov">
+  <meta property="og:description" content="Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.">
+  <meta property="og:url" content="https://kirill-developer.github.io/blog/">
+  <meta property="og:image" content="https://kirill-developer.github.io/assets/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kirill Izmikov — Subsea engineering, industrial SaaS, and applied AI.">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engineering Notes — Kirill Izmikov">
+  <meta name="twitter:description" content="Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.">
+  <meta name="twitter:image" content="https://kirill-developer.github.io/assets/og-card.png">
+  <meta name="twitter:image:alt" content="Kirill Izmikov — Subsea engineering, industrial SaaS, and applied AI.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Theme & JS capability detection before CSS paint -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js-enabled');
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('ki-theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": "https://kirill-developer.github.io/blog/#blog",
+        "url": "https://kirill-developer.github.io/blog/",
+        "name": "Engineering Notes — Kirill Izmikov",
+        "description": "Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.",
+        "inLanguage": "en",
+        "author": { "@id": "https://kirill-developer.github.io/#person" },
+        "publisher": { "@id": "https://kirill-developer.github.io/#person" },
+        "blogPost": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html#article",
+            "headline": "Why Turning Off \"Thinking\" Made My Local LLM Smarter",
+            "url": "https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html",
+            "datePublished": "2026-12-26",
+            "author": { "@id": "https://kirill-developer.github.io/#person" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="/" aria-label="Kirill Izmikov — Home">
+        <span class="brand-mark" aria-hidden="true">KI</span>
+        <span class="brand-text">Kirill Izmikov</span>
+      </a>
+
+      <nav id="nav-menu" class="site-nav" data-open="false" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/#projects">Projects</a></li>
+          <li><a class="nav-link" href="/blog/" aria-current="page">Writing</a></li>
+          <li><a class="nav-link" href="/#experience">Experience</a></li>
+          <li><a class="nav-link" href="/#advisory">Advisory</a></li>
+          <li><a class="nav-link" href="/#credentials">Credentials</a></li>
+          <li><a class="nav-link" href="/#cv">CV</a></li>
+          <li><a class="nav-link" href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" download="Kirill_Izmikov_CV.pdf">Download CV</a>
+
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section blog-hero">
+      <div class="container">
+        <p class="section-eyebrow">Writing · Engineering Notes</p>
+        <h1 class="section-title">Engineering Notes</h1>
+        <p class="section-subtitle">
+          Write-ups from hands-on technical work — measurements, failed runs, trade-offs, and reproducible code rather than polished summaries.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-secondary btn-sm" href="/blog/feed.xml">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 11a9 9 0 0 1 9 9"></path>
+              <path d="M4 4a16 16 0 0 1 16 16"></path>
+              <circle cx="5" cy="19" r="1"></circle>
+            </svg>
+            RSS Feed
+          </a>
+          <a class="btn btn-ghost btn-sm" href="/">← Back to portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Published posts">
+      <div class="container">
+        <ol class="post-list">
+          <li class="post-item">
+            <div class="post-item__meta">
+              <span class="badge badge-accent">Post #01</span>
+              <time datetime="2026-12-26">2026-12-26</time>
+              <span aria-hidden="true">·</span>
+              <span>8 min read</span>
+            </div>
+            <h2 class="post-item__title">
+              <a href="/blog/nonattention-token0-watchdog.html">Why Turning Off “Thinking” Made My Local LLM Smarter</a>
+            </h2>
+            <p class="post-item__summary">
+              A held-out benchmark of first-token log-odds gating (<code>num_predict=1, think=false</code>), CPU pre-gating, regex, BM25, embeddings, and KV-cached prompted LLMs across 1,500 local security logs on an Apple M1. Documents the earlier runs that failed, including why a “100% recall” experiment (Exp 06c) was audited and retired before running Exp 07.
+            </p>
+            <ul class="tag-list" aria-label="Topics">
+              <li class="tag">Local LLMs</li>
+              <li class="tag">Ollama</li>
+              <li class="tag">Benchmarks</li>
+              <li class="tag">Security Logs</li>
+            </ul>
+            <div class="post-item__footer">
+              <a class="btn-link" href="/blog/nonattention-token0-watchdog.html">
+                Read post
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="https://github.com/kirill-developer/token0-watchdog" target="_blank" rel="noopener noreferrer">Code &amp; benchmark ↗</a>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="blog-note" aria-label="Upcoming notes and archive">
+          <p>
+            Future posts will document ongoing work across EktaCore (CPU forensics and EU AI Act Art. 50 audit receipts), SubseaAI, cloud data pipelines, and TRIZ case studies. Earlier essays are archived at <a href="https://kirillizmikov.com/category/blog/" target="_blank" rel="noopener noreferrer">kirillizmikov.com/category/blog ↗</a>.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Kirill Izmikov · Oslo, Norway</p>
+      <p class="footer-note">
+        <a href="/">Portfolio</a> ·
+        <a href="/#writing">Writing</a> ·
+        <a href="/blog/feed.xml">RSS</a> ·
+        <a href="/assets/Kirill_Izmikov_CV.pdf" download="Kirill_Izmikov_CV.pdf">CV (PDF)</a> ·
+        Archive: <a href="https://kirillizmikov.com/" target="_blank" rel="noopener noreferrer">kirillizmikov.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

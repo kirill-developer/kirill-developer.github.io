@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kirill Izmikov — Engineering Notes</title>
+    <link>https://kirill-developer.github.io/blog/</link>
+    <description>Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 26 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <atom:link href="https://kirill-developer.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Turning Off &quot;Thinking&quot; Made My Local LLM Smarter</title>
+      <link>https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html</link>
+      <guid isPermaLink="true">https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html</guid>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Local LLMs</category>
+      <category>Ollama</category>
+      <category>Benchmarks</category>
+      <category>Security Logs</category>
+      <description>A held-out benchmark of first-token log-odds gating (num_predict=1, think=false), CPU pre-gating, regex, BM25, embeddings, and KV-cached prompted LLMs across 1,500 local security logs on an Apple M1. Includes the earlier runs that failed, why Exp 06c's &quot;100% recall&quot; number was retired after a code audit, and reproducible Exp 07 commands and results.</description>
+    </item>
+  </channel>
+</rss>

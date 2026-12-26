@@ -1,0 +1,423 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Kirill Izmikov",
+    "label": "Senior Technical Project Manager & Founder of EktaCore | AI & Industrial SaaS",
+    "image": "https://kirill-developer.github.io/assets/avatar.jpg",
+    "email": "kirill.izmikov@gmail.com",
+    "url": "https://kirill-developer.github.io/",
+    "summary": "Senior Technical Project Manager, AI systems builder, and industrial SaaS leader based in Oslo, Norway. Leads enterprise agentic AI, GDPR/DAMA data governance, and cloud platform delivery at Rystad Energy AS while building EktaCore (forensic deepfake detection Android app, B2B API, and MCP server) and open-source LLM verification tooling (Token0 Watchdog). Norwegian citizen; speaks English, Norwegian, and Polish.",
+    "location": {
+      "city": "Oslo",
+      "countryCode": "NO",
+      "region": "Oslo"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "kirillizmikov",
+        "url": "https://www.linkedin.com/in/kirillizmikov/"
+      },
+      {
+        "network": "GitHub",
+        "username": "kirill-developer",
+        "url": "https://github.com/kirill-developer"
+      },
+      {
+        "network": "EktaCore",
+        "username": "ektacore",
+        "url": "https://ektacore.com/"
+      },
+      {
+        "network": "Website",
+        "username": "kirillizmikov",
+        "url": "https://kirillizmikov.com/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Rystad Energy AS",
+      "position": "Senior Technical Project Manager",
+      "location": "Oslo, Norway",
+      "startDate": "2024-06",
+      "summary": "Leads enterprise agentic AI initiatives, data governance, analytics ROI programs, and multi-team cloud platform delivery.",
+      "highlights": [
+        "Leading Microsoft Copilot Store agentic AI delivery.",
+        "Driving AI-assisted GDPR audit and DAMA data governance initiatives.",
+        "Delivering Apache Superset analytics with $40K immediate savings and $5M roadmap ROI.",
+        "Managing the Spektra cloud platform across a 10+ engineer team plus two 5+ engineer teams."
+      ]
+    },
+    {
+      "name": "Rystad Energy AS",
+      "position": "Senior Analyst",
+      "location": "Oslo, Norway",
+      "startDate": "2023-02",
+      "endDate": "2024-06",
+      "summary": "Delivered energy market analytics and data-driven advisory."
+    },
+    {
+      "name": "Independent Consulting & AI/CS Coursework",
+      "position": "Independent Consultant",
+      "startDate": "2022-10",
+      "endDate": "2023-02",
+      "summary": "Independent advisory alongside focused artificial intelligence and computer science coursework."
+    },
+    {
+      "name": "FutureOn AS",
+      "position": "Product Specialist",
+      "location": "Oslo, Norway",
+      "startDate": "2021-02",
+      "endDate": "2022-10",
+      "summary": "Product specialist at industrial digital twin SaaS company acquired by Kongsberg Digital.",
+      "highlights": [
+        "Worked with enterprise energy clients including Equinor, Shell, Aker BP, and Eni.",
+        "Received Platinum recognition.",
+        "Delivered €50K+ in usage analytics value."
+      ]
+    },
+    {
+      "name": "Danfoss Power Solutions AS",
+      "position": "Business Development Manager",
+      "location": "Oslo, Norway",
+      "startDate": "2017-10",
+      "endDate": "2020-10",
+      "summary": "Drove regional business development and commercial expansion.",
+      "highlights": [
+        "Delivered 285% regional sales growth."
+      ]
+    },
+    {
+      "name": "Marine Garden AS",
+      "position": "Co-Founder & VP Technology",
+      "location": "Norway",
+      "startDate": "2016",
+      "endDate": "2017",
+      "summary": "Co-founded and led technology strategy for an impact venture backed by European and Norwegian innovation programs.",
+      "highlights": [
+        "Recognized in Nordic Top 50 Impact.",
+        "Supported by EU Horizon 2020, Innovation Norway, and Skattefunn."
+      ]
+    },
+    {
+      "name": "Moonwalk Tomorrow AS",
+      "position": "Co-Owner & Co-Founder",
+      "location": "Norway",
+      "startDate": "2015",
+      "endDate": "2016",
+      "summary": "Co-owned and co-founded a venture studio launching 4 startups with NTNU and Innovation Norway.",
+      "highlights": [
+        "Launched and developed Pawa tech, Marine Garden, Mocean One, and Majiko."
+      ]
+    },
+    {
+      "name": "Aker Solutions ASA",
+      "position": "Subsea Systems Engineer",
+      "location": "Oslo, Norway",
+      "startDate": "2012",
+      "endDate": "2016",
+      "summary": "Engineered subsea systems across global deepwater offshore developments.",
+      "highlights": [
+        "Contributed to Mamba, Kaombo, and Johan Castberg offshore projects."
+      ]
+    },
+    {
+      "name": "Shtokman Development AG",
+      "position": "Subsea Production System Engineer",
+      "startDate": "2010",
+      "endDate": "2012",
+      "summary": "Delivered subsea production system engineering for an Arctic offshore megaproject.",
+      "highlights": [
+        "Awarded the CEO Award (2012)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Bergen (UiB)",
+      "area": "Cybersecurity, Web Application Security, and Natural Language Processing (NLP)",
+      "startDate": "2025",
+      "endDate": "2026"
+    },
+    {
+      "institution": "Norwegian University of Science and Technology (NTNU)",
+      "area": "Technical and Business Coursework",
+      "startDate": "2020",
+      "endDate": "2024"
+    },
+    {
+      "institution": "University of Stavanger (UiS)",
+      "area": "Machine Learning and Deep Learning (CNN)",
+      "startDate": "2022",
+      "endDate": "2022"
+    },
+    {
+      "institution": "BI Norwegian Business School",
+      "area": "Business and Management Coursework",
+      "startDate": "2020",
+      "endDate": "2022"
+    },
+    {
+      "institution": "Northern (Arctic) Federal University",
+      "area": "Mechanical Engineering (Oil & Gas)",
+      "studyType": "BEng (Hons) — NOKUT-approved",
+      "startDate": "2005",
+      "endDate": "2010"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Panelist — \"AI & the Future of Work\", Youth to Business 2025",
+      "date": "2025",
+      "awarder": "BI Oslo"
+    },
+    {
+      "title": "2nd Place, EPAM Startup Jam",
+      "date": "2020",
+      "awarder": "EPAM"
+    },
+    {
+      "title": "Nordic Top 50 Impact",
+      "date": "2019",
+      "awarder": "Nordic Impact"
+    },
+    {
+      "title": "EU Horizon 2020 & Seal of Excellence",
+      "awarder": "European Commission"
+    },
+    {
+      "title": "Winner, Google Startup Weekend Oslo — \"Angules Drone\"",
+      "date": "2015",
+      "awarder": "Google Startup Weekend Oslo"
+    },
+    {
+      "title": "CEO Award",
+      "date": "2012",
+      "awarder": "Shtokman Development AG"
+    },
+    {
+      "title": "Golden Reserve of Oil & Gas 2010 Finalist",
+      "date": "2010",
+      "awarder": "Golden Reserve of Oil & Gas"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Google for Startups Immersion EMEA 2026 (powered by Antler) — Completed",
+      "date": "2026",
+      "issuer": "Google for Startups / Antler"
+    },
+    {
+      "name": "Google Cloud Startup School: Gemma & Open Models Q4 2026 — Accepted",
+      "date": "2026",
+      "issuer": "Google Cloud"
+    },
+    {
+      "name": "CDMP Data Management Fundamentals",
+      "date": "2026-02",
+      "issuer": "DAMA International"
+    },
+    {
+      "name": "PRINCE2 Agile",
+      "issuer": "AXELOS"
+    },
+    {
+      "name": "TRIZ & Systematic Innovation Advanced Practitioner",
+      "date": "2019",
+      "issuer": "ICGTC"
+    },
+    {
+      "name": "Data Engineering Zoomcamp",
+      "issuer": "DataTalks.Club"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Enterprise AI & LLM Engineering",
+      "keywords": [
+        "Microsoft Copilot Store",
+        "Agentic AI",
+        "Forensic Deepfake Detection",
+        "EU AI Act Article 50",
+        "Ollama",
+        "Gemma",
+        "LangGraph",
+        "MCP (Model Context Protocol)",
+        "NLP"
+      ]
+    },
+    {
+      "name": "Data Governance & Engineering",
+      "keywords": [
+        "DAMA Data Governance",
+        "GDPR Audit",
+        "GCP",
+        "BigQuery",
+        "Terraform",
+        "Airflow",
+        "dbt",
+        "dlt",
+        "Apache Superset",
+        "Looker Studio",
+        "Supabase",
+        "PostGIS"
+      ]
+    },
+    {
+      "name": "Software & Product Delivery",
+      "keywords": [
+        "Python",
+        "React",
+        "TypeScript",
+        "Web Workers",
+        "ECharts",
+        "Android",
+        "Chainlit",
+        "Cloud Platform Delivery",
+        "Industrial SaaS"
+      ]
+    },
+    {
+      "name": "Leadership & Innovation",
+      "keywords": [
+        "Technical Project Management",
+        "PRINCE2 Agile",
+        "TRIZ Systematic Innovation",
+        "Venture Building",
+        "Business Development",
+        "Subsea Engineering"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Norwegian",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Polish",
+      "fluency": "Fluent"
+    }
+  ],
+  "projects": [
+    {
+      "name": "EktaCore",
+      "description": "Forensic deepfake detection platform with an Android app, B2B API, and MCP server delivering CPU-fast, explainable results and EU AI Act Art. 50 audit receipts.",
+      "highlights": [
+        "CPU-fast forensic deepfake detection with explainable outputs.",
+        "EU AI Act Article 50 audit receipt generation.",
+        "Available across Android app, B2B API, and Model Context Protocol (MCP) server."
+      ],
+      "keywords": [
+        "Deepfake Detection",
+        "Android",
+        "B2B API",
+        "MCP Server",
+        "EU AI Act Art. 50"
+      ],
+      "url": "https://ektacore.com/"
+    },
+    {
+      "name": "EktaCore MCP Server",
+      "description": "Model Context Protocol server integrating EktaCore forensic media verification into AI agent workflows.",
+      "keywords": [
+        "MCP",
+        "AI Agents",
+        "Authenticity Verification"
+      ],
+      "url": "https://github.com/EktaCore/mcp-server"
+    },
+    {
+      "name": "Token0 Watchdog",
+      "description": "First-token log-odds Ollama LLM watchdog benchmarked against chain-of-thought (CoT) evaluation.",
+      "highlights": [
+        "Experiment 07: 2.66x faster vs CoT.",
+        "86.7% fewer completion tokens.",
+        "79.0% Policy F1 vs 77.2% CoT.",
+        "48.0% vs 55.0% hard-negative false positive rate.",
+        "151 tests passing."
+      ],
+      "keywords": [
+        "LLM Safety",
+        "Ollama",
+        "Log-Odds",
+        "Benchmarking"
+      ],
+      "url": "https://github.com/kirill-developer/token0-watchdog"
+    },
+    {
+      "name": "Google Gemma Upstream Contribution (gembassy PR #3)",
+      "description": "Upstream open-source pull request submitted to google-gemma/gembassy.",
+      "keywords": [
+        "Gemma",
+        "Open Source",
+        "Pull Request"
+      ],
+      "url": "https://github.com/google-gemma/gembassy/pull/3"
+    },
+    {
+      "name": "SubseaAI (In Development)",
+      "description": "Domain AI assistant for offshore subsea intelligence using SODIR and NSTA public datasets.",
+      "keywords": [
+        "Python",
+        "LangGraph",
+        "Chainlit",
+        "Supabase",
+        "PostGIS",
+        "SODIR",
+        "NSTA"
+      ],
+      "url": "https://github.com/kirill-developer"
+    },
+    {
+      "name": "Manhattan Traffic Analysis (MTA CRZ Entries Pipeline)",
+      "description": "End-to-end cloud data engineering pipeline tracking 110 Manhattan Congestion Relief Zone checkpoints.",
+      "highlights": [
+        "Built with GCP, BigQuery, Terraform, Airflow, dbt, dlt, and Looker Studio.",
+        "Public Looker Studio dashboard: https://lookerstudio.google.com/s/gF6UXDJmAm0"
+      ],
+      "keywords": [
+        "GCP",
+        "BigQuery",
+        "Terraform",
+        "Airflow",
+        "dbt",
+        "dlt",
+        "Looker Studio"
+      ],
+      "url": "https://github.com/kirill-developer/mta-crz-entries-pipeline"
+    },
+    {
+      "name": "SuperRender (MVP)",
+      "description": "High-performance browser data visualization MVP rendering 100K+ points at 60 fps.",
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Web Workers",
+        "ECharts"
+      ],
+      "url": "https://superrender.vercel.app"
+    },
+    {
+      "name": "TRIZ & Venture Portfolio",
+      "description": "Applied systematic innovation portfolio encompassing 11+ TRIZ case studies and 4 founded startups.",
+      "keywords": [
+        "TRIZ",
+        "Systematic Innovation",
+        "Venture Building"
+      ],
+      "url": "https://kirill-developer.github.io/"
+    }
+  ],
+  "meta": {
+    "canonical": "https://kirill-developer.github.io/assets/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-12-26",
+    "note": "Raw phone number intentionally excluded from public JSON Resume; available inside https://kirill-developer.github.io/assets/Kirill_Izmikov_CV.pdf."
+  }
+}
