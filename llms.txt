@@ -1,12 +1,13 @@
 # Kirill Izmikov
 
-> Subsea engineering, industrial SaaS, and applied AI. Senior Technical Project Manager at Rystad Energy AS and Founder of EktaCore, based in Oslo, Norway. 15+ years spanning deepwater subsea engineering (Aker Solutions, Shtokman), B2B industrial growth and digital twin SaaS (Danfoss, FutureOn), enterprise AI and cloud data platforms (Microsoft Copilot Store, Apache Superset), and independent AI systems (EktaCore, Token0 Watchdog), grounded in Advanced TRIZ. Norwegian citizen; languages: English, Norwegian, Polish.
+> Subsea engineering, industrial SaaS, and applied AI. Senior Technical Project Manager at Rystad Energy AS, based in Oslo, Norway. 15+ years spanning deepwater subsea engineering (Aker Solutions, Shtokman), industrial sales and digital twin SaaS (Danfoss, FutureOn), enterprise AI and cloud data platforms (Microsoft Copilot Store, Apache Superset), and independent AI projects (Token0 Watchdog), grounded in Advanced TRIZ. Norwegian citizen; languages: English, Norwegian, Polish.
 
-Kirill Izmikov works across subsea engineering, industrial SaaS commercialization, enterprise AI and data governance delivery, and applied AI systems — including EktaCore (forensic deepfake detection Android app, B2B API, and MCP server; Google for Startups Immersion EMEA 2026 / Antler), Token0 Watchdog (local LLM screening with upstream Google Gemma `gembassy#3` PR), and 4 startups launched with NTNU and Innovation Norway.
+Kirill Izmikov writes about benchmarks, applied AI, cloud data platforms, and systematic innovation — starting with Token0 Watchdog (local LLM screening on Ollama with upstream Google Gemma `gembassy#3` PR).
 
 ## Primary Links
 
-- [Personal Website](https://kirill-developer.github.io/): Portfolio, executive profile, projects, career timeline, and advisory capabilities.
+- [Personal Website](https://kirill-developer.github.io/): Blog, open-source projects, and contact.
+- [About & Full Background](https://kirill-developer.github.io/about/): Career timeline, education, certifications, and CV.
 - [Executive CV (PDF)](https://kirill-developer.github.io/assets/Kirill_Izmikov_CV.pdf): Complete curriculum vitae including full contact details.
 - [JSON Resume](https://kirill-developer.github.io/assets/resume.json): Machine-readable structured career record (JSON Resume schema).
 - [LinkedIn](https://www.linkedin.com/in/kirillizmikov/): Professional network and career history.
@@ -17,8 +18,7 @@ Kirill Izmikov works across subsea engineering, industrial SaaS commercializatio
 
 ## Key Products & Open Source
 
-- [EktaCore](https://ektacore.com/): Forensic deepfake detection platform featuring an Android app, B2B API, and MCP server. Designed for CPU-fast, explainable authenticity checks and EU AI Act Article 50 audit receipts.
-- [EktaCore MCP Server](https://github.com/EktaCore/mcp-server): Model Context Protocol server exposing EktaCore authenticity verification to agentic workflows.
+- [EktaCore MCP Server](https://github.com/EktaCore/mcp-server): Early-stage media authenticity project (stealth; open-source MCP server on GitHub).
 - [Token0 Watchdog](https://github.com/kirill-developer/token0-watchdog): First-token log-odds Ollama LLM watchdog. Experiment 07 benchmark results: 2.66x faster than chain-of-thought (CoT), 86.7% fewer completion tokens, 79.0% Policy F1 vs 77.2% CoT, 48.0% vs 55.0% hard-negative false positive rate, with 151 tests passing.
 - [Google Gemma Upstream PR](https://github.com/google-gemma/gembassy/pull/3): Upstream open-source contribution to `google-gemma/gembassy`.
 - [SubseaAI](https://github.com/kirill-developer): Domain AI assistant for offshore subsea data (SODIR & NSTA) built with Python, LangGraph, Chainlit, and Supabase + PostGIS (status: In Development).

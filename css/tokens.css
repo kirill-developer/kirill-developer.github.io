@@ -169,9 +169,9 @@
     --radius-full: 9999px;
 
     /* Layout Constants */
-    --container-max: 1180px;
-    --header-height: 4.5rem;
-    --section-py: clamp(3.75rem, 3rem + 3vw, 5.75rem);
+    --container-max: 960px;
+    --header-height: 4.25rem;
+    --section-py: clamp(2.75rem, 2.25rem + 2vw, 4rem);
 
     /* Transitions */
     --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

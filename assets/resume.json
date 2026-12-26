@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Kirill Izmikov",
-    "label": "Senior Technical Project Manager & Founder of EktaCore | AI & Industrial SaaS",
+    "label": "Senior Technical Project Manager | Applied AI, Cloud Data & Industrial Systems",
     "image": "https://kirill-developer.github.io/assets/avatar.jpg",
     "email": "kirill.izmikov@gmail.com",
     "url": "https://kirill-developer.github.io/",
-    "summary": "Senior Technical Project Manager, AI systems builder, and industrial SaaS leader based in Oslo, Norway. Leads enterprise agentic AI, GDPR/DAMA data governance, and cloud platform delivery at Rystad Energy AS while building EktaCore (forensic deepfake detection Android app, B2B API, and MCP server) and open-source LLM verification tooling (Token0 Watchdog). Norwegian citizen; speaks English, Norwegian, and Polish.",
+    "summary": "Senior Technical Project Manager based in Oslo, Norway, working on applied AI, data governance, and cloud platform delivery at Rystad Energy AS. 15+ years spanning subsea systems engineering, industrial SaaS, and early-stage ventures; builds independent open-source AI tools including Token0 Watchdog and an early-stage media authenticity project (stealth). Norwegian citizen; speaks English, Norwegian, and Polish.",
     "location": {
       "city": "Oslo",
       "countryCode": "NO",

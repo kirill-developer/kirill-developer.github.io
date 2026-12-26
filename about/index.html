@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Kirill Izmikov</title>
+  <meta name="description" content="Background, career history, education, certifications, and CV of Kirill Izmikov (Oslo, Norway).">
+  <meta name="author" content="Kirill Izmikov">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F4C81" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#090D16" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://kirill-developer.github.io/about/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+  <link rel="alternate" type="application/json" href="/assets/resume.json" title="JSON Resume">
+  <link rel="alternate" type="application/rss+xml" title="Kirill Izmikov — Blog" href="/blog/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Kirill Izmikov">
+  <meta property="og:title" content="About — Kirill Izmikov">
+  <meta property="og:description" content="Career history, education, certifications, and CV of Kirill Izmikov (Oslo, Norway).">
+  <meta property="og:url" content="https://kirill-developer.github.io/about/">
+  <meta property="og:image" content="https://kirill-developer.github.io/assets/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About — Kirill Izmikov">
+  <meta name="twitter:description" content="Career history, education, certifications, and CV of Kirill Izmikov (Oslo, Norway).">
+  <meta name="twitter:image" content="https://kirill-developer.github.io/assets/og-card.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Theme & JS capability detection before CSS paint -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js-enabled');
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('ki-theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://kirill-developer.github.io/about/#about",
+        "url": "https://kirill-developer.github.io/about/",
+        "name": "About — Kirill Izmikov",
+        "mainEntity": { "@id": "https://kirill-developer.github.io/#person" },
+        "isPartOf": { "@id": "https://kirill-developer.github.io/#website" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kirill-developer.github.io/#person",
+        "name": "Kirill Izmikov",
+        "url": "https://kirill-developer.github.io/",
+        "jobTitle": "Senior Technical Project Manager",
+        "worksFor": { "@type": "Organization", "name": "Rystad Energy AS" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Oslo", "addressCountry": "NO" },
+        "knowsLanguage": ["en", "nb", "pl"],
+        "sameAs": [
+          "https://www.linkedin.com/in/kirillizmikov/",
+          "https://github.com/kirill-developer",
+          "https://t.me/innovationitsme",
+          "https://kirillizmikov.com/"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="/" aria-label="Kirill Izmikov — Home">
+        <span class="brand-mark" aria-hidden="true">KI</span>
+        <span class="brand-text">Kirill Izmikov</span>
+      </a>
+
+      <nav id="nav-menu" class="site-nav" data-open="false" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/blog/">Blog</a></li>
+          <li><a class="nav-link" href="/#projects">Projects</a></li>
+          <li><a class="nav-link is-active" href="/about/" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" download="Kirill_Izmikov_CV.pdf">CV</a>
+
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="blog-hero">
+      <div class="container about-hero">
+        <p class="section-eyebrow">About &amp; CV</p>
+        <h1 class="hero-title">Background</h1>
+        <p class="article-subtitle">
+          I'm based in Oslo, Norway (Norwegian citizen; English, Norwegian, and Polish). Over the past 15+ years I've worked across deepwater subsea engineering, industrial B2B growth, digital twin SaaS, cloud data platforms, and applied AI — alongside co-founding a handful of early-stage ventures.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" download="Kirill_Izmikov_CV.pdf">Download CV (PDF)</a>
+          <button type="button" class="btn btn-secondary btn-sm" data-open-cv>Preview CV</button>
+          <a class="btn btn-ghost btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" target="_blank" rel="noopener noreferrer">Open PDF in New Tab</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="exp-tabs" role="group" aria-label="Filter experience by track">
+          <button type="button" class="exp-tab" data-exp-filter="all" aria-pressed="true">All Roles</button>
+          <button type="button" class="exp-tab" data-exp-filter="leadership" aria-pressed="false">Enterprise &amp; Product</button>
+          <button type="button" class="exp-tab" data-exp-filter="ventures" aria-pressed="false">Ventures &amp; Subsea</button>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item" data-exp-group="leadership">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jun 2024 – Present</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Senior Technical Project Manager</h3>
+                <span class="timeline-org">Rystad Energy AS</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Partnered with Microsoft to bring Rystad's agentic AI solutions into the Microsoft Copilot Store under enterprise security and governance requirements.</li>
+                <li>Implemented an AI-assisted GDPR compliance audit process and established a DAMA-aligned data governance operating model.</li>
+                <li>Incubated and deployed Apache Superset as an open-source BI alternative ($40K immediate annual savings; $5M projected roadmap impact).</li>
+                <li>Led a 10+ person engineering team moving legacy desktop applications to the Spektra cloud platform, plus two 5+ person teams (Renewables &amp; Power; Analyst Portal).</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="leadership">
+            <div class="timeline-meta">
+              <span class="timeline-date">Feb 2023 – Jun 2024</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Senior Analyst</h3>
+                <span class="timeline-org">Rystad Energy AS</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Delivered quarterly market intelligence briefings for C-suite leaders at Equinor, Subsea7, OneSubsea, and other energy majors.</li>
+                <li>Built customer-facing analytical products and supported commercial teams and Rystad's consulting practice.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="leadership">
+            <div class="timeline-meta">
+              <span class="timeline-date">Oct 2022 – Feb 2023</span>
+              <span class="timeline-location">Career Break</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Independent Consulting &amp; AI/CS Coursework</h3>
+                <span class="timeline-org">Self-Directed</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Delivered independent consulting engagements, completed university AI and CS coursework, and built software prototypes.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="leadership">
+            <div class="timeline-meta">
+              <span class="timeline-date">Feb 2021 – Oct 2022</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Product Specialist</h3>
+                <span class="timeline-org">FutureOn AS (acquired by Kongsberg Digital)</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Supported industrial digital twin SaaS adoption across Equinor, Shell, AkerBP, Eni, and 10+ operators (Platinum recognition).</li>
+                <li>Ran enterprise workshops (20–30 engineers/session) and built automation tooling cutting collaboration tasks from hours to minutes.</li>
+                <li>Built client usage analytics from zero visibility (€50K+ immediate business value).</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="leadership">
+            <div class="timeline-meta">
+              <span class="timeline-date">Oct 2017 – Oct 2020</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Business Development Manager</h3>
+                <span class="timeline-org">Danfoss Power Solutions AS</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built a new regional distributor partnership driving 285% regional sales growth without cannibalizing existing accounts.</li>
+                <li>Led Northern European Oil &amp; Gas and Marine commercialization of an acquired product line.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="ventures">
+            <div class="timeline-meta">
+              <span class="timeline-date">2016 – 2017</span>
+              <span class="timeline-location">Oslo / Philippines</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Co-Founder &amp; VP Technology</h3>
+                <span class="timeline-org">Marine Garden AS</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Co-founded a subsea aquaculture venture later listed in the Nordic Top 50 Impact ranking.</li>
+                <li>Secured EU Horizon 2020, Innovation Norway, Skattefunn, and private funding for Norway-to-Philippines commercial expansion.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="ventures">
+            <div class="timeline-meta">
+              <span class="timeline-date">2015 – 2016</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Co-Owner &amp; Co-Founder</h3>
+                <span class="timeline-org">Moonwalk Tomorrow AS</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Ran 100-day accelerators with NTNU and Innovation Norway.</li>
+                <li>Launched and fundraised 4 early-stage startups: Pawa tech, Marine Garden, Mocean One, and Majiko.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="ventures">
+            <div class="timeline-meta">
+              <span class="timeline-date">2012 – 2016</span>
+              <span class="timeline-location">Oslo, Norway</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Subsea Systems Engineer</h3>
+                <span class="timeline-org">Aker Solutions ASA</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Led 5+ engineer teams across 10+ deepwater megaprojects including Mamba, Kaombo, and Johan Castberg.</li>
+                <li>Proposed patentable concepts and built company-wide CAPEX/OPEX estimation software.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-exp-group="ventures">
+            <div class="timeline-meta">
+              <span class="timeline-date">2010 – 2012</span>
+              <span class="timeline-location">Paris, France</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Subsea Production System Engineer</h3>
+                <span class="timeline-org">Shtokman Development AG</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Technical and commercial evaluations and contractor selection for an Arctic offshore megaproject (CEO Award).</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Recognition -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education, Certifications &amp; Recognition</h2>
+        </div>
+
+        <div class="credentials-grid credentials-grid--about">
+          <article class="credential-card">
+            <h3 class="credential-card__title">Education</h3>
+            <ul class="credential-list">
+              <li>
+                <span class="cred-org">University of Bergen</span>
+                <span class="cred-period">2025 – 2026</span>
+                <span class="cred-detail">Cybersecurity, Web Application Security, NLP</span>
+              </li>
+              <li>
+                <span class="cred-org">NTNU</span>
+                <span class="cred-period">2020 – 2024</span>
+                <span class="cred-detail">Digital Strategy &amp; Leadership, Big Data, Python, Petroleum Cybernetics, Digitization &amp; Maintenance Management</span>
+              </li>
+              <li>
+                <span class="cred-org">UiS &amp; BI Norwegian Business School</span>
+                <span class="cred-period">2020 – 2022</span>
+                <span class="cred-detail">UiS: ML &amp; Deep Learning CNN · BI: Project Management, Sustainability, Digital Innovation</span>
+              </li>
+              <li>
+                <span class="cred-org">Northern (Arctic) Federal University</span>
+                <span class="cred-period">2005 – 2010</span>
+                <span class="cred-detail">BEng (Hons) Mechanical Engineering, Oil &amp; Gas · NOKUT-approved</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="credential-card">
+            <h3 class="credential-card__title">Certifications &amp; Programs</h3>
+            <ul class="credential-list">
+              <li>
+                <span class="cred-org">CDMP Data Management Fundamentals</span>
+                <span class="cred-period">Feb 2026</span>
+                <span class="cred-detail">DAMA data governance standard</span>
+              </li>
+              <li>
+                <span class="cred-org">PRINCE2 Agile</span>
+                <span class="cred-period">Certified</span>
+                <span class="cred-detail">Structured agile delivery</span>
+              </li>
+              <li>
+                <span class="cred-org">TRIZ &amp; Systematic Innovation</span>
+                <span class="cred-period">ICGTC 2019</span>
+                <span class="cred-detail">Advanced Practitioner</span>
+              </li>
+              <li>
+                <span class="cred-org">Data Engineering Zoomcamp</span>
+                <span class="cred-period">Completed</span>
+                <span class="cred-detail">GCP, BigQuery, dbt, Airflow, Terraform</span>
+              </li>
+              <li>
+                <span class="cred-org">Google for Startups Immersion</span>
+                <span class="cred-period">EMEA 2026 · Completed</span>
+                <span class="cred-detail">Powered by Antler</span>
+              </li>
+              <li>
+                <span class="cred-org">Google Cloud Startup School</span>
+                <span class="cred-period">Q4 2026 · Accepted</span>
+                <span class="cred-detail">Gemma &amp; Open Models track</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="credential-card">
+            <h3 class="credential-card__title">Speaking &amp; Recognition</h3>
+            <ul class="credential-list">
+              <li>
+                <span class="cred-org">Youth to Business 2025 (BI Oslo)</span>
+                <span class="cred-period">2025</span>
+                <span class="cred-detail">Panelist — “AI &amp; the Future of Work”</span>
+              </li>
+              <li>
+                <span class="cred-org">EPAM Startup Jam</span>
+                <span class="cred-period">2020</span>
+                <span class="cred-detail">2nd Place</span>
+              </li>
+              <li>
+                <span class="cred-org">Nordic Top 50 Impact</span>
+                <span class="cred-period">2019</span>
+                <span class="cred-detail">Marine Garden AS</span>
+              </li>
+              <li>
+                <span class="cred-org">EU Horizon 2020 &amp; Seal of Excellence</span>
+                <span class="cred-period">Grant Award</span>
+                <span class="cred-detail">European innovation funding</span>
+              </li>
+              <li>
+                <span class="cred-org">Google Startup Weekend Oslo</span>
+                <span class="cred-period">2015</span>
+                <span class="cred-detail">Winner — “Angules Drone”</span>
+              </li>
+              <li>
+                <span class="cred-org">Shtokman Development AG</span>
+                <span class="cred-period">2012</span>
+                <span class="cred-detail">CEO Award</span>
+              </li>
+              <li>
+                <span class="cred-org">Golden Reserve of Oil &amp; Gas</span>
+                <span class="cred-period">2010</span>
+                <span class="cred-detail">National Finalist</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="blog-note">
+          <p>
+            Earlier TRIZ case studies and subsea project references are archived on
+            <a href="https://kirillizmikov.com/project-references/" target="_blank" rel="noopener noreferrer">kirillizmikov.com/project-references/</a>.
+            For questions or collaborations, <a href="/#contact">send a message</a> or ping me on
+            <a href="https://t.me/innovationitsme" target="_blank" rel="noopener noreferrer">Telegram (@innovationitsme)</a>.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Kirill Izmikov · Oslo</p>
+      <ul class="footer-links" aria-label="Footer links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="https://github.com/kirill-developer" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/kirillizmikov/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://t.me/innovationitsme" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+        <li><a href="mailto:kirill.izmikov@gmail.com">Email</a></li>
+        <li><a href="/blog/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- CV Preview Modal -->
+  <dialog id="cv-dialog" class="modal-dialog modal-dialog--wide" aria-labelledby="cv-dialog-title">
+    <div class="modal-surface">
+      <header class="modal-header">
+        <div class="modal-heading">
+          <span class="badge badge-accent">PDF Preview</span>
+          <h2 id="cv-dialog-title" class="modal-title">Kirill Izmikov — Curriculum Vitae</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close CV preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+      <div class="modal-content modal-content--pdf">
+        <iframe id="cv-frame" data-src="/assets/Kirill_Izmikov_CV.pdf" title="Kirill Izmikov CV PDF"></iframe>
+      </div>
+      <footer class="modal-footer">
+        <a class="btn btn-primary btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" download="Kirill_Izmikov_CV.pdf">Download PDF</a>
+        <a class="btn btn-secondary btn-sm" href="/assets/Kirill_Izmikov_CV.pdf" target="_blank" rel="noopener noreferrer">Open in New Tab ↗</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
