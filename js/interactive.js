@@ -621,6 +621,134 @@ export function initOsloTime() {
 }
 
 /**
+ * Initialize contact form (#contact-form) with validation, FormSubmit AJAX submission,
+ * spam honeypot check, and safe mailto fallback on network error.
+ */
+export function initContactForm() {
+  const form = document.getElementById('contact-form');
+  if (!(form instanceof HTMLFormElement)) {
+    return;
+  }
+
+  const nameInput = document.getElementById('cf-name');
+  const emailInput = document.getElementById('cf-email');
+  const topicInput = document.getElementById('cf-topic');
+  const messageInput = document.getElementById('cf-message');
+  const submitBtn = document.getElementById('cf-submit');
+  const statusEl = document.getElementById('form-status');
+  const fallbackLink = document.getElementById('cf-mailto-fallback');
+  const honeyInput = form.querySelector('input[name="_honey"]');
+
+  const recipient = 'kirill.izmikov@gmail.com';
+  const defaultBtnLabel = submitBtn ? submitBtn.textContent : 'Send Message';
+
+  const setStatus = (text, kind) => {
+    if (!statusEl) {
+      return;
+    }
+    statusEl.textContent = text;
+    statusEl.className = kind ? `form-status is-${kind}` : 'form-status';
+    statusEl.hidden = !text;
+  };
+
+  const buildMailtoHref = (name, email, topic, message) => {
+    const subject = `[kirill-developer.github.io] ${topic || 'Message'} — ${name || 'Visitor'}`;
+    const bodyLines = [
+      message || '',
+      '',
+      `— ${name || 'Visitor'}${email ? ` (${email})` : ''}`
+    ];
+    return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+  };
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    if (honeyInput instanceof HTMLInputElement && honeyInput.value.trim() !== '') {
+      form.reset();
+      setStatus('Thanks — your message was received.', 'success');
+      return;
+    }
+
+    const name = nameInput instanceof HTMLInputElement ? nameInput.value.trim() : '';
+    const email = emailInput instanceof HTMLInputElement ? emailInput.value.trim() : '';
+    const topic = topicInput instanceof HTMLSelectElement ? topicInput.value : 'General';
+    const message = messageInput instanceof HTMLTextAreaElement ? messageInput.value.trim() : '';
+
+    if (fallbackLink instanceof HTMLAnchorElement) {
+      fallbackLink.hidden = true;
+    }
+
+    if (!name) {
+      setStatus('Please enter your name.', 'error');
+      if (nameInput instanceof HTMLElement) nameInput.focus();
+      return;
+    }
+
+    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!emailValid) {
+      setStatus('Please enter a valid email address.', 'error');
+      if (emailInput instanceof HTMLElement) emailInput.focus();
+      return;
+    }
+
+    if (!message) {
+      setStatus('Please include a short message.', 'error');
+      if (messageInput instanceof HTMLElement) messageInput.focus();
+      return;
+    }
+
+    if (submitBtn instanceof HTMLButtonElement) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+    }
+    setStatus('', '');
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${recipient}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          topic,
+          message,
+          _subject: `[kirill-developer.github.io] ${topic} — ${name}`
+        })
+      });
+
+      const payload = await response.json().catch(() => ({}));
+      const succeeded = response.ok && payload.success !== 'false' && payload.success !== false;
+
+      if (!succeeded) {
+        throw new Error('Submission rejected');
+      }
+
+      form.reset();
+      setStatus('Message sent. Thanks for reaching out — I will reply soon.', 'success');
+      showToast('Message sent successfully');
+    } catch {
+      if (fallbackLink instanceof HTMLAnchorElement) {
+        fallbackLink.href = buildMailtoHref(name, email, topic, message);
+        fallbackLink.hidden = false;
+      }
+      setStatus(
+        'Could not send directly right now. Use "Open in Email Client" below (your message is prefilled) or reach me on Telegram @innovationitsme.',
+        'error'
+      );
+    } finally {
+      if (submitBtn instanceof HTMLButtonElement) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = defaultBtnLabel;
+      }
+    }
+  });
+}
+
+/**
  * Initialize all interactive UI enhancements on the page.
  */
 export function initInteractive() {
@@ -633,4 +761,5 @@ export function initInteractive() {
   initReveal();
   initCopyEmail();
   initOsloTime();
+  initContactForm();
 }
