@@ -25,7 +25,7 @@ Kirill Izmikov builds EktaCore (deepfake detection across Android, B2B API, and 
 - [Manhattan Traffic Analysis (MTA CRZ Pipeline)](https://github.com/kirill-developer/mta-crz-entries-pipeline): End-to-end GCP, BigQuery, Terraform, Airflow, dbt, dlt, and Looker Studio analytics pipeline covering 110 Manhattan checkpoints.
 - [Manhattan Traffic Dashboard (Looker Studio)](https://lookerstudio.google.com/s/gF6UXDJmAm0): Interactive public dashboard for the MTA CRZ entries pipeline.
 - [SuperRender](https://superrender.vercel.app): High-throughput browser visualization MVP (React, TypeScript, Web Workers, ECharts) rendering 100K+ data points at 60 fps.
-- TRIZ & Venture Portfolio: 11+ applied systematic innovation case studies across 4 founded startups.
+- TRIZ & Venture Portfolio: 11+ applied systematic innovation case studies and early-stage ocean-tech venture work.
 
 ## Technical Writing
 
@@ -41,7 +41,7 @@ Kirill Izmikov builds EktaCore (deepfake detection across Android, B2B API, and 
 - **Product Specialist: FutureOn AS** (Feb 2021–Oct 2022, acquired by Kongsberg Digital): Worked with Equinor, Shell, Aker BP, and Eni; earned Platinum recognition; delivered €50K+ in usage analytics value.
 - **Business Development Manager: Danfoss Power Solutions AS** (Oct 2017–Oct 2020): Achieved 285% regional sales growth.
 - **Co-Founder & VP Technology: Marine Garden AS** (2016–2017): Recognized in Nordic Top 50 Impact; backed by EU Horizon 2020, Innovation Norway, and Skattefunn.
-- **Co-Owner & Co-Founder: Moonwalk Tomorrow AS** (2015–2016): Co-founded 4 startups with NTNU and Innovation Norway (Pawa tech, Marine Garden, Mocean One, Majiko).
+- **Co-Owner & Co-Founder: Moonwalk Tomorrow AS** (2015–2016): Early-stage venture studio work with NTNU and Innovation Norway, including Marine Garden AS.
 - **Subsea Systems Engineer: Aker Solutions ASA** (2012–2016): Delivered engineering on Mamba, Kaombo, and Johan Castberg projects.
 - **Subsea Production System Engineer: Shtokman Development AG** (2010–2012): Recipient of the CEO Award (2012).
 

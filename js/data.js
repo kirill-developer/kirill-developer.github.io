@@ -185,10 +185,10 @@ export const PROJECTS = {
     approach:
       'Applied TRIZ systematic innovation (Advanced Practitioner, ICGTC 2019) across 11+ engineering and innovation case studies (including offshore crane fiber-rope ARIZ, subsea fish farming, and offshore wind value conflict), alongside venture studio execution at Moonwalk Tomorrow AS (with NTNU & Innovation Norway) and Marine Garden AS.',
     impact:
-      'Co-built and launched 4 startups through Moonwalk Tomorrow AS (Pawa tech, Marine Garden, Mocean One, Majiko). Marine Garden AS earned Nordic Top 50 Impact recognition with EU Horizon 2020, Innovation Norway, and Skattefunn support.',
+      'Marine Garden AS earned Nordic Top 50 Impact recognition with EU Horizon 2020, Innovation Norway, and Skattefunn support, alongside early-stage venture studio work through Moonwalk Tomorrow AS with NTNU and Innovation Norway.',
     metrics: [
       { value: '11+', label: 'TRIZ Case Studies' },
-      { value: '4 Startups', label: 'Moonwalk Tomorrow AS' },
+      { value: 'EU H2020', label: 'Innovation Norway & Skattefunn' },
       { value: 'Top 50', label: 'Nordic Impact (Marine Garden)' },
       { value: 'ICGTC 2019', label: 'Advanced Practitioner' }
     ],
