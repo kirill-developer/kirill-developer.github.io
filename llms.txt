@@ -13,7 +13,6 @@ Kirill Izmikov builds EktaCore (deepfake detection across Android, B2B API, and 
 - [LinkedIn](https://www.linkedin.com/in/kirillizmikov/): Professional network and career history.
 - [GitHub](https://github.com/kirill-developer): Open-source repositories, pipelines, and AI engineering work.
 - [Telegram](https://t.me/innovationitsme): Direct messaging (`@innovationitsme`).
-- [Legacy Site](https://kirillizmikov.com/): Earlier personal domain.
 - [Email](mailto:kirill.izmikov@gmail.com): Direct contact for executive roles, advisory, partnerships, and speaking.
 
 ## Key Products & Open Source

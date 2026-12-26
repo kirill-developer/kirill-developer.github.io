@@ -201,7 +201,7 @@ export const PROJECTS = {
       'Industrial Innovation'
     ],
     links: [
-      { label: 'Project References', url: 'https://kirillizmikov.com/project-references/', external: true }
+      { label: 'Full Background & Timeline', url: './about/', external: false }
     ]
   }
 };
