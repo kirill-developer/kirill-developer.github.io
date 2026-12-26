@@ -1,6 +1,6 @@
 # Kirill Izmikov
 
-> Subsea engineering, industrial SaaS, and applied AI. Senior Technical Project Manager at Rystad Energy AS, based in Oslo, Norway. 15+ years spanning deepwater subsea engineering (Aker Solutions, Shtokman), industrial sales and digital twin SaaS (Danfoss, FutureOn), enterprise AI and cloud data platforms (Microsoft Copilot Store, Apache Superset), and independent AI projects (Token0 Watchdog), grounded in Advanced TRIZ. Norwegian citizen; languages: English, Norwegian, Polish.
+> TRIZ (systematic innovation), applied AI, and industrial systems. Senior Technical Project Manager at Rystad Energy AS, based in Oslo, Norway. 15+ years spanning deepwater subsea engineering (Aker Solutions, Shtokman), industrial sales and digital twin SaaS (Danfoss, FutureOn), enterprise AI and cloud data platforms (Microsoft Copilot Store, Apache Superset), and independent AI projects (Token0 Watchdog). Norwegian citizen; languages: English, Norwegian, Polish.
 
 Kirill Izmikov writes about benchmarks, applied AI, cloud data platforms, and systematic innovation — starting with Token0 Watchdog (local LLM screening on Ollama with upstream Google Gemma `gembassy#3` PR).
 
