@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Kirill Izmikov — Engineering Notes</title>
+    <title>Kirill Izmikov: Blog</title>
     <link>https://kirill-developer.github.io/blog/</link>
     <description>Practical engineering notes, benchmarks, and failed runs across local LLMs, forensic AI, cloud data pipelines, and industrial SaaS.</description>
     <language>en-us</language>

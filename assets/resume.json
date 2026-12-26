@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Kirill Izmikov",
-    "label": "Senior Technical Project Manager | Applied AI, Cloud Data & Industrial Systems",
+    "label": "Senior Technical Project Manager | TRIZ, Applied AI & Industrial Systems",
     "image": "https://kirill-developer.github.io/assets/avatar.jpg",
     "email": "kirill.izmikov@gmail.com",
     "url": "https://kirill-developer.github.io/",
-    "summary": "Senior Technical Project Manager based in Oslo, Norway, working on applied AI, data governance, and cloud platform delivery at Rystad Energy AS. 15+ years spanning subsea systems engineering, industrial SaaS, and early-stage ventures; builds independent open-source AI tools including Token0 Watchdog and an early-stage media authenticity project (stealth). Norwegian citizen; speaks English, Norwegian, and Polish.",
+    "summary": "Senior Technical Project Manager based in Oslo, Norway, working on applied AI, data governance, and cloud platform delivery at Rystad Energy AS. 15+ years spanning subsea systems engineering, industrial SaaS, and early-stage ventures; builds independent open-source AI tools including Token0 Watchdog and EktaCore (deepfake detection across Android, B2B API, and MCP server). Norwegian citizen; speaks English, Norwegian, and Polish.",
     "location": {
       "city": "Oslo",
       "countryCode": "NO",
@@ -166,14 +166,14 @@
     {
       "institution": "Northern (Arctic) Federal University",
       "area": "Mechanical Engineering (Oil & Gas)",
-      "studyType": "BEng (Hons) — NOKUT-approved",
+      "studyType": "BEng (Hons): NOKUT-approved",
       "startDate": "2005",
       "endDate": "2010"
     }
   ],
   "awards": [
     {
-      "title": "Panelist — \"AI & the Future of Work\", Youth to Business 2025",
+      "title": "Panelist: \"AI & the Future of Work\", Youth to Business 2025",
       "date": "2025",
       "awarder": "BI Oslo"
     },
@@ -192,7 +192,7 @@
       "awarder": "European Commission"
     },
     {
-      "title": "Winner, Google Startup Weekend Oslo — \"Angules Drone\"",
+      "title": "Winner, Google Startup Weekend Oslo: \"Angules Drone\"",
       "date": "2015",
       "awarder": "Google Startup Weekend Oslo"
     },
@@ -209,12 +209,12 @@
   ],
   "certificates": [
     {
-      "name": "Google for Startups Immersion EMEA 2026 (powered by Antler) — Completed",
+      "name": "Google for Startups Immersion EMEA 2026 (powered by Antler): Completed",
       "date": "2026",
       "issuer": "Google for Startups / Antler"
     },
     {
-      "name": "Google Cloud Startup School: Gemma & Open Models Q4 2026 — Accepted",
+      "name": "Google Cloud Startup School: Gemma & Open Models Q4 2026: Accepted",
       "date": "2026",
       "issuer": "Google Cloud"
     },

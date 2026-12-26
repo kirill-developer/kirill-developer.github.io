@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KI monogram">
-  <rect width="64" height="64" rx="14" fill="#0F4C81"/>
-  <rect x="3" y="3" width="58" height="58" rx="11.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
-  <!-- Architectural Signal Amber corner accent -->
-  <path d="M46 64H50C57.732 64 64 57.732 64 50V46L46 64Z" fill="#D97706"/>
-  <!-- Subtle architectural vertical rule -->
-  <line x1="39.5" y1="16" x2="39.5" y2="48" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-  <!-- Geometric K -->
-  <path d="M16 17H22V29.5L32.2 17H39.2L27.8 30.8L39.8 47H32.6L23.5 34.4L22 36.2V47H16V17Z" fill="#FFFFFF"/>
-  <!-- Geometric I -->
-  <path d="M44 17H50V47H44V17Z" fill="#FFFFFF"/>
-  <!-- Amber terminal dot accent -->
-  <circle cx="47" cy="11.5" r="2.75" fill="#F59E0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <style>
+    .triz-outer { stroke: #0F4C81; }
+    .triz-inner { stroke: #0F4C81; stroke-opacity: 0.52; }
+    .triz-node { fill: #0F4C81; }
+    .triz-core { fill: #D97706; }
+    @media (prefers-color-scheme: dark) {
+      .triz-outer { stroke: #38BDF8; }
+      .triz-inner { stroke: #38BDF8; stroke-opacity: 0.58; }
+      .triz-node { fill: #38BDF8; }
+      .triz-core { fill: #F59E0B; }
+    }
+  </style>
+  <path class="triz-outer" d="M16 5L26.5 24H5.5L16 5Z" stroke-width="2.2" stroke-linejoin="round"/>
+  <path class="triz-inner" d="M16 5V17.5M5.5 24L16 17.5M26.5 24L16 17.5" stroke-width="1.5" stroke-linecap="round"/>
+  <circle class="triz-node" cx="16" cy="5" r="2.6"/>
+  <circle class="triz-node" cx="5.5" cy="24" r="2.6"/>
+  <circle class="triz-node" cx="26.5" cy="24" r="2.6"/>
+  <circle class="triz-core" cx="16" cy="17.5" r="3.2"/>
 </svg>

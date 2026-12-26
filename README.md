@@ -1,4 +1,4 @@
-# Kirill Izmikov — Personal Website
+# Kirill Izmikov: Personal Website
 
 Live site: **https://kirill-developer.github.io/**
 

@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Why Turning Off “Thinking” Made My Local LLM Smarter — Kirill Izmikov</title>
-  <meta name="description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1 — including failed runs and why Exp 06c was retired.">
+  <title>Why Turning Off “Thinking” Made My Local LLM Smarter | Kirill Izmikov</title>
+  <meta name="description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1, including failed runs and why Exp 06c was retired.">
   <meta name="author" content="Kirill Izmikov">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0F4C81" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#090D16" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="alternate" type="application/rss+xml" title="Kirill Izmikov — Engineering Notes" href="/blog/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Kirill Izmikov: Blog" href="/blog/feed.xml">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
   <link rel="alternate" type="application/json" href="/assets/resume.json" title="JSON Resume">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -21,13 +21,13 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Kirill Izmikov">
   <meta property="og:title" content="Why Turning Off &quot;Thinking&quot; Made My Local LLM Smarter">
-  <meta property="og:description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1 — including failed runs and why Exp 06c was retired.">
+  <meta property="og:description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1, including failed runs and why Exp 06c was retired.">
   <meta property="og:url" content="https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html">
   <meta property="og:image" content="https://kirill-developer.github.io/assets/og-card.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kirill Izmikov — Subsea engineering, industrial SaaS, and applied AI.">
+  <meta property="og:image:alt" content="Kirill Izmikov: TRIZ, applied AI, and industrial systems.">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-12-26T11:00:00Z">
   <meta property="article:author" content="Kirill Izmikov">
@@ -39,9 +39,9 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Why Turning Off &quot;Thinking&quot; Made My Local LLM Smarter">
-  <meta name="twitter:description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1 — including failed runs and why Exp 06c was retired.">
+  <meta name="twitter:description" content="Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1, including failed runs and why Exp 06c was retired.">
   <meta name="twitter:image" content="https://kirill-developer.github.io/assets/og-card.png">
-  <meta name="twitter:image:alt" content="Kirill Izmikov — Subsea engineering, industrial SaaS, and applied AI.">
+  <meta name="twitter:image:alt" content="Kirill Izmikov: TRIZ, applied AI, and industrial systems.">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,7 @@
         "@id": "https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html#article",
         "headline": "Why Turning Off \"Thinking\" Made My Local LLM Smarter",
         "alternativeHeadline": "Benchmarking first-token logprobs, cascades, and regex across 1,500 local security logs on an Apple M1.",
-        "description": "Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1 — including failed runs and why Exp 06c was retired.",
+        "description": "Benchmarking first-token logprobs, cascades, and regex across 1,500 held-out local security logs on an Apple M1, including failed runs and why Exp 06c was retired.",
         "url": "https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html",
         "mainEntityOfPage": "https://kirill-developer.github.io/blog/nonattention-token0-watchdog.html",
         "datePublished": "2026-12-26",
@@ -102,7 +102,7 @@
           "@type": "Blog",
           "@id": "https://kirill-developer.github.io/blog/#blog",
           "url": "https://kirill-developer.github.io/blog/",
-          "name": "Engineering Notes — Kirill Izmikov"
+          "name": "Blog | Kirill Izmikov"
         },
         "about": {
           "@type": "SoftwareSourceCode",
@@ -120,8 +120,15 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="site-brand" href="/" aria-label="Kirill Izmikov — Home">
-        <span class="brand-mark" aria-hidden="true">KI</span>
+      <a class="site-brand" href="/" aria-label="Kirill Izmikov, home">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 4.5L23 20.5H5L14 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M14 4.5V15M5 20.5L14 15M23 20.5L14 15" stroke="currentColor" stroke-width="1.35" stroke-opacity="0.55" stroke-linecap="round"/>
+          <circle cx="14" cy="4.5" r="2.2" fill="currentColor"/>
+          <circle cx="5" cy="20.5" r="2.2" fill="currentColor"/>
+          <circle cx="23" cy="20.5" r="2.2" fill="currentColor"/>
+          <circle cx="14" cy="15" r="2.8" fill="var(--accent-amber)"/>
+        </svg>
         <span class="brand-text">Kirill Izmikov</span>
       </a>
 

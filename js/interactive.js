@@ -583,7 +583,7 @@ export function initCopyEmail() {
       showToast(
         copied
           ? `Email copied: ${email}`
-          : `Copy unavailable — email: ${email}`
+          : `Copy unavailable. Email: ${email}`
       );
     });
   });
@@ -652,11 +652,11 @@ export function initContactForm() {
   };
 
   const buildMailtoHref = (name, email, topic, message) => {
-    const subject = `[kirill-developer.github.io] ${topic || 'Message'} — ${name || 'Visitor'}`;
+    const subject = `[kirill-developer.github.io] ${topic || 'Message'} | ${name || 'Visitor'}`;
     const bodyLines = [
       message || '',
       '',
-      `— ${name || 'Visitor'}${email ? ` (${email})` : ''}`
+      `- ${name || 'Visitor'}${email ? ` (${email})` : ''}`
     ];
     return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
   };
@@ -666,7 +666,7 @@ export function initContactForm() {
 
     if (honeyInput instanceof HTMLInputElement && honeyInput.value.trim() !== '') {
       form.reset();
-      setStatus('Thanks — your message was received.', 'success');
+      setStatus('Thanks, your message was received.', 'success');
       return;
     }
 
@@ -716,7 +716,7 @@ export function initContactForm() {
           email,
           topic,
           message,
-          _subject: `[kirill-developer.github.io] ${topic} — ${name}`
+          _subject: `[kirill-developer.github.io] ${topic} | ${name}`
         })
       });
 
@@ -728,7 +728,7 @@ export function initContactForm() {
       }
 
       form.reset();
-      setStatus('Message sent. Thanks for reaching out — I will reply soon.', 'success');
+      setStatus('Message sent. Thanks for reaching out. I will reply soon.', 'success');
       showToast('Message sent successfully');
     } catch {
       if (fallbackLink instanceof HTMLAnchorElement) {

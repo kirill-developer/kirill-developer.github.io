@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Kirill Izmikov — TRIZ, applied AI, and industrial systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Kirill Izmikov: TRIZ, applied AI, and industrial systems">
   <defs>
     <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090D16"/>
@@ -28,10 +28,14 @@
   <path d="M44 96V64C44 52.954 52.954 44 64 44H96" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
   <path d="M1156 534V566C1156 577.046 1147.046 586 1136 586H1104" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
 
-  <g transform="translate(88, 92)">
-    <rect width="60" height="60" rx="14" fill="#0F4C81" stroke="rgba(56,189,248,0.45)" stroke-width="1.5"/>
-    <path d="M44 60H46C53.732 60 60 53.732 60 46V44L44 60Z" fill="#D97706"/>
-    <text x="30" y="39" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="1">KI</text>
+  <!-- TRIZ Su-Field Triad mark -->
+  <g transform="translate(88, 92) scale(2.15)" fill="none">
+    <path d="M14 4.5L23 20.5H5L14 4.5Z" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M14 4.5V15M5 20.5L14 15M23 20.5L14 15" stroke="#38BDF8" stroke-width="1.35" stroke-opacity="0.55" stroke-linecap="round"/>
+    <circle cx="14" cy="4.5" r="2.2" fill="#38BDF8"/>
+    <circle cx="5" cy="20.5" r="2.2" fill="#38BDF8"/>
+    <circle cx="23" cy="20.5" r="2.2" fill="#38BDF8"/>
+    <circle cx="14" cy="15" r="2.8" fill="#F59E0B"/>
   </g>
 
   <text x="1112" y="128" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="18" font-weight="500" fill="#94A3B8" letter-spacing="0.5">kirill-developer.github.io</text>
@@ -42,5 +46,5 @@
 
   <line x1="88" y1="454" x2="1112" y2="454" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>
 
-  <text x="88" y="508" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="19" font-weight="500" fill="#CBD5E1" letter-spacing="0.4">Oslo, Norway  ·  Blog, open-source projects &amp; CV</text>
+  <text x="88" y="508" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="19" font-weight="500" fill="#CBD5E1" letter-spacing="0.4">Oslo, Norway  ·  Blog, projects &amp; CV</text>
 </svg>

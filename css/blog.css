@@ -389,7 +389,7 @@
   }
 
   /* --------------------------------------------
-     Article Prose — Comfortable Technical Reading Rhythm
+     Article Prose: Comfortable Technical Reading Rhythm
   -------------------------------------------- */
   .article-prose {
     font-family: var(--font-body);
@@ -613,7 +613,7 @@
   }
 
   /* --------------------------------------------
-     Chart Figures — Light Canvas in BOTH Themes!
+     Chart Figures: Light Canvas in BOTH Themes!
      (Guarantees matplotlib SVG labels stay legible in dark mode)
   -------------------------------------------- */
   .article-figure {

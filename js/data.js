@@ -21,14 +21,14 @@ export const PROJECTS = {
   ektacore: {
     badge: 'AI · Founder',
     title: 'EktaCore',
-    subtitle: 'Forensic AI deepfake detection — Android app, B2B API & MCP server',
+    subtitle: 'Forensic AI deepfake detection (Android app, B2B API, and MCP server)',
     status: 'Active Product',
     problem:
       'Synthetic media and deepfakes expose enterprises, media teams, and regulated organizations to fraud, evidentiary disputes, and emerging EU AI Act Article 50 transparency obligations.',
     approach:
-      'Architected a CPU-fast forensic AI detection platform delivered across an Android app, a B2B API, and an open MCP server—producing explainable detection results and signed audit receipts without requiring heavy GPU clusters.',
+      'Built a CPU-fast forensic AI detection platform across an Android app, a B2B API, and an open MCP server. It returns explainable results and signed audit receipts without heavy GPU clusters.',
     impact:
-      'Selected for Google for Startups Immersion EMEA 2026 (powered by Antler) and accepted to Google Cloud Startup School: Gemma & Open Models (Q4 2026). Equips technical and compliance teams with verifiable, auditable deepfake screening built for practical deployment and EU AI Act Article 50 workflows.',
+      'Selected for Google for Startups Immersion EMEA 2026 (powered by Antler) and accepted to Google Cloud Startup School: Gemma & Open Models (Q4 2026). Equips technical and compliance teams with verifiable, auditable deepfake screening ready for EU AI Act Article 50 workflows.',
     metrics: [
       { value: 'CPU-Fast', label: 'Inference Profile' },
       { value: 'Art. 50', label: 'EU AI Act Workflows' },
@@ -181,9 +181,9 @@ export const PROJECTS = {
     subtitle: 'TRIZ Advanced Practitioner, Marine Garden AS & Moonwalk Tomorrow AS',
     status: 'Portfolio & Track Record',
     problem:
-      'Complex industrial challenges and early-stage deep-tech ventures frequently stall when technical innovation is disconnected from structured problem-solving and commercial execution.',
+      'Industrial engineering problems and early-stage ventures often get stuck between hard technical constraints and real-world market needs.',
     approach:
-      'Applied TRIZ systematic innovation (Advanced Practitioner, ICGTC 2019) across 11+ engineering and innovation case studies—including offshore crane fiber-rope ARIZ, subsea fish farming, and offshore wind value conflict—alongside venture studio execution at Moonwalk Tomorrow AS (with NTNU & Innovation Norway) and Marine Garden AS.',
+      'Applied TRIZ systematic innovation (Advanced Practitioner, ICGTC 2019) across 11+ engineering and innovation case studies (including offshore crane fiber-rope ARIZ, subsea fish farming, and offshore wind value conflict), alongside venture studio execution at Moonwalk Tomorrow AS (with NTNU & Innovation Norway) and Marine Garden AS.',
     impact:
       'Co-built and launched 4 startups through Moonwalk Tomorrow AS (Pawa tech, Marine Garden, Mocean One, Majiko). Marine Garden AS earned Nordic Top 50 Impact recognition with EU Horizon 2020, Innovation Norway, and Skattefunn support.',
     metrics: [

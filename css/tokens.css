@@ -24,7 +24,7 @@
   --border-strong: #CBD5E1;
   --border-accent: rgba(15, 76, 129, 0.28);
 
-  /* Brand Accents — Nordic Fjord Cobalt & Signal Amber */
+  /* Brand Accents: Nordic Fjord Cobalt & Signal Amber */
   --accent-primary: #0F4C81;
   --accent-primary-hover: #0B3A63;
   --accent-primary-soft: rgba(15, 76, 129, 0.08);
@@ -81,7 +81,7 @@
   --border-strong: #334155;
   --border-accent: rgba(56, 189, 248, 0.34);
 
-  /* Brand Accents — Sky-Cobalt & Signal Amber */
+  /* Brand Accents: Sky-Cobalt & Signal Amber */
   --accent-primary: #38BDF8;
   --accent-primary-hover: #7DD3FC;
   --accent-primary-soft: rgba(56, 189, 248, 0.12);
@@ -169,7 +169,7 @@
     --radius-full: 9999px;
 
     /* Layout Constants */
-    --container-max: 960px;
+    --container-max: 1120px;
     --header-height: 4.25rem;
     --section-py: clamp(2.75rem, 2.25rem + 2vw, 4rem);
 
