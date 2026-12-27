@@ -16,7 +16,7 @@
       <category>Ollama</category>
       <category>Benchmarks</category>
       <category>Security Logs</category>
-      <description>A held-out benchmark of first-token log-odds gating (num_predict=1, think=false), CPU pre-gating, regex, BM25, embeddings, and KV-cached prompted LLMs across 1,500 local security logs on an Apple M1. Includes the earlier runs that failed, why Exp 06c's &quot;100% recall&quot; number was retired after a code audit, and reproducible Exp 07 commands and results.</description>
+      <description>Skipping chain-of-thought made my local LLM 2.66x faster on 1,500 held-out security logs (Apple M1), with 86.7% fewer completion tokens. Includes the earlier runs that failed, why Exp 06c's &quot;100% recall&quot; number was retired after a code audit, and reproducible Exp 07 commands and results.</description>
     </item>
   </channel>
 </rss>
