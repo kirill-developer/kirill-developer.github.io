@@ -352,9 +352,9 @@
     overflow: hidden;
     border-radius: var(--radius-lg);
     border: 1px solid var(--border-subtle);
-    background-color: #FFFFFF;
-    padding: 0.35rem;
-    box-shadow: var(--shadow-xs);
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
     transition: border-color var(--duration-fast) var(--ease-out),
       box-shadow var(--duration-fast) var(--ease-out);
   }
@@ -368,7 +368,7 @@
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
-    border-radius: calc(var(--radius-lg) - 0.35rem);
+    border-radius: 0;
   }
 
   .writing-entry__body {
